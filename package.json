@@ -1,0 +1,16 @@
+{
+  "name": "mtpp-lab1",
+  "version": "1.0.0",
+  "description": "MTPP Lab 1 — Sequential vs multithreaded execution in Node.js (worker_threads / libuv)",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "bench": "node src/benchmark.mjs",
+    "gen-files": "node src/io/gen-files.mjs"
+  },
+  "author": "Назарій СТЕПАНОВ, ІМ-51мн",
+  "license": "MIT"
+}
